@@ -92,7 +92,7 @@ function renderItems(items) {
             </div>
             <div class="item-actions">
                 <button onclick="toggleBought(${item.id})">
-                    ${item.purchased ? 'Отменить' : 'Отметить'}
+                    ${item.bought ? 'Отменить' : 'Отметить'}
                 </button>
                 <button onclick="deleteItem(${item.id})">
                     Удалить

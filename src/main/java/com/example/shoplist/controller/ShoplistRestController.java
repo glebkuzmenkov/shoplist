@@ -14,12 +14,9 @@ import java.util.concurrent.atomic.AtomicLong;
 
 @RestController
 @RequestMapping("/shoplist")
-@CrossOrigin(origins = "*")
 public class ShoplistRestController {
     private Map<Long, ShopListEntity> entities = new ConcurrentHashMap<>();
     private final AtomicLong idGenerator = new AtomicLong(1);
-
-    //public ShoplistRestController() {}
 
     @GetMapping
     public ResponseEntity<List<ShopListEntity>> sowList() {
