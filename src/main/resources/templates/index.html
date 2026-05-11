@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopList</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Список покупок</h1>
+        </div>
+        <div class="add">
+            <input type="text" id="itemName" placeholder="Введите название товара...">
+            <br>
+            <input type="number" id="itemCount" placeholder="Введите количество...">
+            <br>
+            <button onclick="addItem()">Добавить</button>
+        </div>
+        <div id="errorMessage" style="display: none"></div>
+        <div id="shopList">
+            <div>Ждёмс...</div>
+        </div>
+    </div>
+    <script src="script/app.js"></script>
+</body>
+</html>
